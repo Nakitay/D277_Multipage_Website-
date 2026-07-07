@@ -4,8 +4,8 @@ Student Name: WguNargiza Umali
 Course: Front-End Web Development - D277
 Task: UCM2 Task 2: Multipage Website
 
-Project Title: Arizona State Government Office Website
-Project Description: A multipage website for a state government office featuring a home page, three interior pages, a contact form, external CSS styling, and JavaScript validation.
+Project Title: Colorado State Government Office Website
+Project Description: A multipage website for a Colorado state government office featuring a home page, three interior pages, a contact form, external CSS styling, and JavaScript validation.
 
 GitLab Repository URL: [Add the GitLab repository URL after creating the GitLab project]
 GitLab Pages URL: [Add the GitLab Pages URL after publishing the site]

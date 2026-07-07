@@ -1,12 +1,12 @@
 # D277 Multipage Website
 
-This project contains a multipage website for a state government office website built with HTML, CSS, and JavaScript.
+This project contains a multipage website for a Colorado state government office built with HTML, CSS, and JavaScript.
 
 ## Pages
 - Home: index.html
 - Capital city: capital.html
-- Noncapital city: tucson.html
-- Noncapital city: mesa.html
+- Noncapital city: colorado-springs.html
+- Noncapital city: aurora.html
 - Contact form: contact.html
 - References: references.html
 
