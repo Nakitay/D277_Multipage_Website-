@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#f7d9a0"/>
+  <rect y="320" width="800" height="180" fill="#7fb069"/>
+  <rect y="300" width="800" height="40" fill="#c49a4b"/>
+  <path d="M0 330 C120 260, 250 260, 350 320 C430 360, 500 365, 620 300 C700 260, 760 245, 800 255 L800 500 L0 500 Z" fill="#a6c96f"/>
+  <path d="M120 220 C160 140, 240 110, 310 180" stroke="#8b5e3c" stroke-width="18" fill="none" stroke-linecap="round"/>
+  <path d="M480 190 C520 135, 610 125, 670 176" stroke="#8b5e3c" stroke-width="16" fill="none" stroke-linecap="round"/>
+  <circle cx="610" cy="150" r="45" fill="#f8f3d4"/>
+  <text x="70" y="90" font-family="Georgia, serif" font-size="42" fill="#1f4e79">Arizona</text>
+</svg>

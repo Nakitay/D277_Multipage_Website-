@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="800" viewBox="0 0 1200 800">
+  <rect width="1200" height="800" fill="#f6f8fc"/>
+  <rect x="40" y="40" width="1120" height="120" rx="16" fill="#1f4e79"/>
+  <rect x="90" y="70" width="220" height="40" rx="8" fill="#ffffff" opacity="0.9"/>
+  <rect x="360" y="70" width="90" height="20" rx="8" fill="#ffffff" opacity="0.9"/>
+  <rect x="480" y="70" width="90" height="20" rx="8" fill="#ffffff" opacity="0.9"/>
+  <rect x="600" y="70" width="90" height="20" rx="8" fill="#ffffff" opacity="0.9"/>
+  <rect x="720" y="70" width="90" height="20" rx="8" fill="#ffffff" opacity="0.9"/>
+  <rect x="80" y="220" width="1040" height="260" rx="20" fill="#ffffff"/>
+  <rect x="120" y="260" width="360" height="140" rx="12" fill="#eef4fb"/>
+  <rect x="520" y="250" width="260" height="160" rx="12" fill="#dce8f6"/>
+  <rect x="820" y="250" width="180" height="160" rx="12" fill="#f9c74f"/>
+  <rect x="80" y="520" width="500" height="180" rx="18" fill="#ffffff"/>
+  <rect x="620" y="520" width="500" height="180" rx="18" fill="#ffffff"/>
+  <text x="90" y="190" font-family="Georgia, serif" font-size="28" fill="#1f4e79">Home Page Layout</text>
+</svg>

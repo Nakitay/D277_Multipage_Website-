@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
+  <rect width="600" height="400" fill="#f7d8a0"/>
+  <rect y="300" width="600" height="100" fill="#7fb069"/>
+  <circle cx="430" cy="140" r="70" fill="#f6e27a"/>
+  <path d="M120 270 L220 180 L290 260 L380 150 L470 270 Z" fill="#4f6d7a"/>
+  <rect x="140" y="180" width="60" height="90" fill="#2f4858"/>
+  <text x="80" y="80" font-family="Georgia, serif" font-size="32" fill="#1f4e79">Tucson</text>
+</svg>

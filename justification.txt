@@ -1,0 +1,5 @@
+Justification for Updates to Task 1 Layouts
+
+The original Task 1 layouts were adapted into a more functional multipage website by expanding the single-page structure into a full navigation-based experience. The home page was redesigned to introduce Arizona with a stronger hero section, clearer content organization, and a more polished government-office style. The interior pages were adjusted to support city-specific information with consistent layout elements, images, and supporting details such as population, incorporation year, region, classification, and average income comparisons.
+
+The contact page was also updated to include a user-facing web form with labels, text fields, a text area, and JavaScript validation. These changes were made to improve usability, provide a clear information structure, and align the design with the requirements of a live website while keeping the visual style consistent across all pages.
