@@ -1,6 +1,6 @@
 Student Project Submission Form
 
-Student Name: WguNargiza Umali
+Student Name: Nargiza Umali
 Course: Front-End Web Development - D277
 Task: UCM2 Task 2: Multipage Website
 
@@ -9,7 +9,6 @@ Project Description: A multipage website for a Colorado state government office 
 
 GitLab Repository URL: [Add the GitLab repository URL after creating the GitLab project]
 GitLab Pages URL: [Add the GitLab Pages URL after publishing the site]
-Local Preview URL: http://127.0.0.1:8000/index.html
 
 Notes:
 - The website includes original HTML, CSS, and JavaScript files.

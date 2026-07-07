@@ -49,6 +49,11 @@ main {
   object-fit: cover;
 }
 
+.hero-text {
+  position: relative;
+  top: 5px;
+}
+
 .hero-text a {
   display: inline-block;
   margin-top: 1rem;
@@ -136,6 +141,7 @@ h1, h2, h3 {
   color: #102132;
 }
 
-.table {
+table {
   width: 100%;
+  border-collapse: collapse;
 }
