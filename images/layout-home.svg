@@ -8,7 +8,9 @@
   <rect x="720" y="70" width="90" height="20" rx="8" fill="#ffffff" opacity="0.9"/>
   <rect x="80" y="220" width="1040" height="260" rx="20" fill="#ffffff"/>
   <rect x="120" y="260" width="360" height="140" rx="12" fill="#eef4fb"/>
-  <rect x="520" y="250" width="260" height="160" rx="12" fill="#dce8f6"/>
+  <path d="M520 390 L610 260 L700 390 L780 220 L900 390" fill="#4c6b89"/>
+  <path d="M520 390 L610 310 L690 390 L760 280 L870 390" fill="#3c5473"/>
+  <circle cx="850" cy="240" r="56" fill="#f9d56e"/>
   <rect x="820" y="250" width="180" height="160" rx="12" fill="#f9c74f"/>
   <rect x="80" y="520" width="500" height="180" rx="18" fill="#ffffff"/>
   <rect x="620" y="520" width="500" height="180" rx="18" fill="#ffffff"/>
