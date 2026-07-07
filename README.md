@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # D277 Multipage Website
 
 This project contains a multipage website for a Colorado state government office built with HTML, CSS, and JavaScript.
