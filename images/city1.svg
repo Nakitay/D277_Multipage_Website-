@@ -1,12 +1,8 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="600" height="400" viewBox="0 0 600 400">
   <rect width="600" height="400" fill="#eaf4ff"/>
   <rect y="300" width="600" height="100" fill="#6fa96f"/>
-  <path d="M110 270 L220 180 L290 250 L380 150 L470 270 Z" fill="#4c6b89"/>
-  <path d="M130 270 L210 140 L270 200 L330 120 L410 270" fill="#3c5473"/>
-  <circle cx="430" cy="120" r="60" fill="#f9d56e"/>
-  <path d="M315 145 L345 108 L370 142 L355 160 L323 162 Z" fill="none" stroke="#2f4858" stroke-width="8" stroke-linejoin="round"/>
-  <path d="M180 170 C210 145, 245 145, 260 170" stroke="#2f4858" stroke-width="7" fill="none" stroke-linecap="round"/>
-  <path d="M155 205 C185 185, 220 185, 245 205" stroke="#2f4858" stroke-width="7" fill="none" stroke-linecap="round"/>
-  <rect x="140" y="180" width="60" height="90" fill="#2f4858"/>
+  <path d="M90 270 L190 170 L260 240 L350 140 L470 270 Z" fill="#4c6b89"/>
+  <path d="M130 270 L220 200 L300 270 L390 180 L470 270 Z" fill="#3c5473"/>
+  <circle cx="440" cy="120" r="48" fill="#f9d56e"/>
   <text x="80" y="80" font-family="Georgia, serif" font-size="32" fill="#1f4e79">Colorado Springs</text>
 </svg>
